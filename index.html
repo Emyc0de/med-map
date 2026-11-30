@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+
+    <title> Medmap </title>
+
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class='logo'>
+            <svg xmlns="http://w3.org" viewBox="0 0 400 400" width="40%">
+
+                <!-- Grupo principal centralizado -->
+                <g stroke="#000000" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+
+                    <!-- Arcos curvos externos (4 quadrantes formando um anel duplo) -->
+                    <!-- Superior Direito -->
+                    <path
+                        d="M 222.5 113.2 A 90 90 0 0 1 286.8 177.5 A 3.5 3.5 0 0 1 280.1 179.5 A 83 83 0 0 0 220.5 119.9 A 3.5 3.5 0 0 1 222.5 113.2 Z"
+                        fill="#ffffff" />
+                    <!-- Inferior Direito -->
+                    <path
+                        d="M 286.8 222.5 A 90 90 0 0 1 222.5 286.8 A 3.5 3.5 0 0 1 220.5 280.1 A 83 83 0 0 0 280.1 220.5 A 3.5 3.5 0 0 1 286.8 222.5 Z"
+                        fill="#ffffff" />
+                    <!-- Inferior Esquerdo -->
+                    <path
+                        d="M 177.5 286.8 A 90 90 0 0 1 113.2 222.5 A 3.5 3.5 0 0 1 119.9 220.5 A 83 83 0 0 0 179.5 280.1 A 3.5 3.5 0 0 1 177.5 286.8 Z"
+                        fill="#ffffff" />
+                    <!-- Superior Esquerdo -->
+                    <path
+                        d="M 113.2 177.5 A 90 90 0 0 1 177.5 113.2 A 3.5 3.5 0 0 1 179.5 119.9 A 83 83 0 0 0 119.9 179.5 A 3.5 3.5 0 0 1 113.2 177.5 Z"
+                        fill="#ffffff" />
+
+                    <!-- Linhas retas de conexão -->
+                    <line x1="200" y1="130" x2="200" y2="175" /> <!-- Topo -->
+                    <line x1="200" y1="242" x2="200" y2="270" /> <!-- Base -->
+                    <line x1="130" y1="200" x2="155" y2="200" /> <!-- Esquerda -->
+                    <line x1="245" y1="200" x2="270" y2="200" /> <!-- Direita -->
+
+                    <!-- Nós circulares (anéis externos brancos + núcleos azuis) -->
+                    <!-- Nó Superior -->
+                    <circle cx="200" cy="113" r="17" fill="#ffffff" />
+                    <circle cx="200" cy="113" r="11" fill="#1fc8ff" />
+
+                    <!-- Nó Inferior -->
+                    <circle cx="200" cy="287" r="17" fill="#ffffff" />
+                    <circle cx="200" cy="287" r="11" fill="#1fc8ff" />
+
+                    <!-- Nó Esquerdo -->
+                    <circle cx="113" cy="200" r="17" fill="#ffffff" />
+                    <circle cx="113" cy="200" r="11" fill="#1fc8ff" />
+
+                    <!-- Nó Direito -->
+                    <circle cx="287" cy="200" r="17" fill="#ffffff" />
+                    <circle cx="287" cy="200" r="11" fill="#1fc8ff" />
+
+                    <!-- Coração Central -->
+                    <path d="M 200 242 
+             C 180 225, 154 205, 154 184 
+             C 154 168, 167 158, 181 158 
+             C 191 158, 197 164, 200 171 
+             C 203 164, 209 158, 219 158 
+             C 233 158, 246 168, 246 184 
+             C 246 205, 220 225, 200 242 Z" fill="#1fc8ff" />
+                </g>
+            </svg>
+
+            <h1> Medmap </h1>
+
+        </div>
+
+        <div class="menu">
+            <a href="#"> Home </a>
+            <a href="#"> Serviços </a>
+            <a href="#"> Planos </a>
+            <a id="botao" href="#"> Entrar </a>
+
+        </div>
+
+
+    </nav>
+
+    <div class="home">
+        <h1> Encontre Conecte Inclua+ </h1>
+        <p> Busca orientada à necessidade. </p>
+
+        <div-container class="instrucao">
+            <div>
+                <h3 class="busque"> 1. Busque no mapa </h1>
+                    <p> Veja clínicas e profissionais perto da sua casa </p>
+
+            </div>
+            <div>
+                <h3 class="salve"> 2. Salve favoritos</h1>
+                    <p> Organize perfis em pastas </p>
+
+
+            </div>
+            <div>
+                <h3 class="fale"> 3. Fale direto </h1>
+                    <p> Contato ou links de agendamentos em cada perfil </p>
+
+
+            </div>
+
+        </div-container>
+
+        <form action="/buscar" method="get" role="search">
+
+            <input type="search" id="campo-busca" placeholder="Digite seu endereço ou serviço para buscar no mapa"
+                required>
+            <button type="submit" id="botao-busca"> Buscar </button>
+        </form>
+
+    </div>
+
+
+
+
+
+    <footer>
+
+
+    </footer>
+
+
+
+</body>
+
+
+
+
+
+
+</html>
